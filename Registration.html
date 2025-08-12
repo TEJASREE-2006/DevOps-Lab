@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>Hackathon Registration Form</title>
+        <style>
+            body{background-color:#8ec8fa; display:flex; align-items:center; justify-content: center; margin:0;}
+            .container{background:#a1e6c8; display: block; padding:20px; text-align:left; border-radius: 10px;}
+        .submit-btn {
+            margin-top: 15px; width: 100%; padding: 8px; background-color: #ff8c00; border: none; border-radius: 5px; cursor: pointer;}
+        .submit-btn:hover {background-color: #e67600;}
+        </style>
+    </head>
+    <body>
+        <div class="container">
+        <h2><center>Hackathon Registration Form</center></h2>
+            <form  action="/action_page.php">
+            Name: <input type="text" name="Name"/><br><br>
+
+            Email Address: <input type="text" name="email"/><br><br>
+
+            Address: <textarea name="Address" rows="4" cols="30">Enter address..</textarea><br><br>
+
+            Gender: <input type="radio" name="gender" value="m"/>Male
+            <input type="radio" name="gender" value="f"/>Female
+            <input type="radio" name="gender" value="o"/>Others<br><br>
+
+            Mobile Number: <input type="text" name="mobile"/><br><br>
+
+            Date of Birth: <input type="date" name="DOB"/><br><br>
+
+            Professional Qualification: <select name="Qualification">
+                <option>-Select your qualification-</option>
+                <option value="Diploma">Diploma</option>
+                <option value="BD(P)">Bachelor Degree (Pursuing)</option>
+                <option value="BD(O)">Bachelor Degree (Obtained)</option>
+                <option value="MD">Master Degree</option>
+                <option value="Doctorate">Doctorate</option>
+                <option value="Others">If others, please specify</option></select><br><br>
+             
+            Profession(if choosen others): <input type="text" name="Profession"/><br><br>
+
+            Are you an individual or part of team?
+               <label><input type="radio" name="first" id="individual" value="individual"/>Individual</label>
+               <label><input type="radio" name="first" id="team" value="team"/>Team<br><br></label>
+
+            Problem Statement: <select name="problem">
+                <option>-Please select-</option>
+                <option value="1">Waste Management</option>
+                <option value="2">Pollution Monitoring</option>
+                <option value="3">Traffic Management</option>
+                <option value="4">If any other issue, please specify</option></select><br><br>
+
+            Please Upload Document<pre>[This document should give brief about technology, platform
+and methodology that would be used to build your solution]</pre>
+              <input type="file" id="myFile" name="filename">
+              <input type="submit"><br><br>
+
+            </form>
+            <input type="checkbox"/>All the above details are true<br>
+
+            <input type="submit" value="Register" class="submit-btn"/>
+        </div>
+    </body>
+</html>
